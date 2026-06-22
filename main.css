@@ -1,0 +1,73 @@
+
+body { 
+  background-color: #fffbeb;
+  font-family: "Lato", sans-serif;;
+}
+
+.wrapper {
+  background-color: white;
+  border: 2px solid #546880;
+}
+
+header {
+  background-color: #c0cac9;
+  padding: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 300%;
+  font-family: "Original Surfer", sans-serif;
+}
+
+header h2 {
+  font-size: 200%;
+  color: #546880;
+}
+
+header figure {
+  width: 200px;
+  text-align: center;
+  margin-left: 3em;
+  font-size: 80%;
+}
+
+header img {
+  border: 2px solid white;
+  border-radius: 2em;
+  margin-bottom: .5em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+main {
+  width: 960px;
+  margin: 0 auto;
+  font-size: 135%;
+  line-height: 1.3;
+  padding: 1em 0 0 0;
+}
+
+footer {
+  background-color: #c0cac9;
+  padding: 1em;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+footer a {
+  font-size: 160%;
+  text-decoration: none;
+  color: #546880;
+}
+
+footer a:hover {
+  color: blue;
+  text-shadow: 0 0 5px white;
+}
